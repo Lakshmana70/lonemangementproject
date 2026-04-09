@@ -1,0 +1,76 @@
+.landing-page {
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+}
+
+/* Hero Section with your project's gradient */
+/* Hero Section with Background Image */
+.hero-section {
+  min-height: 100vh;
+  position: relative;
+  padding-top: 80px;
+  
+  /* Background Image Setup */
+  background: 
+    /* 1. Dark Gradient Overlay (makes text readable) */
+    linear-gradient(135deg, rgba(0, 32, 74, 0.9) 0%, rgba(0, 100, 160, 0.8) 100%),
+    /* 2. The Image (Finance/Office Theme) */
+    url('https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1932&q=80');
+    
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* Creates a cool parallax effect when scrolling */
+}
+
+/* Feature Cards */
+.feature-card {
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #f0f0f0;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.icon-wrapper {
+  width: 80px;
+  height: 80px;
+  background: #f0f9ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+/* Animations */
+.animate-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.delay-1 { animation-delay: 0.2s; }
+.delay-2 { animation-delay: 0.4s; }
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Navbar Button override */
+.navbar .btn-light {
+  background: white;
+  color: #0072ff;
+  border: none;
+}
+
+.navbar .btn-light:hover {
+  background: #f8f9fa;
+  transform: translateY(-2px);
+}
